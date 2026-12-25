@@ -11,9 +11,18 @@
     <remote name="halcyon"
             fetch="https://github.com/halcyonproject" />
 
+    <remote name="yatp"
+            fetch="https://github.com/yetanotherTanzaniteProject" />
+    
+    <remote name="millennium"
+            fetch="https://github.com/MillenniumOSS" />
+
+    <remote name="cinna-private"
+            fetch="git@github.com:cinnamonbunni" />
+
     <!-- Repos -->
     <project path="device/xiaomi/tanzanite-kernel" name="android_device_xiaomi_tanzanite-kernel" remote="nx" revision="vanilla" />
-    <project path="device/xiaomi/tanzanite" name="android_device_xiaomi_tanzanite" remote="nx" revision="lineage-24.0" />
+    <project path="device/xiaomi/tanzanite" name="android_device_xiaomi_tanzanite" remote="yatp" revision="lineage-24.0" />
 
     <!-- Vendor -->
     <project path="device/mediatek/sepolicy_vndr" name="device_mediatek_sepolicy_vndr" remote="halcyon" revision="17.0" />
@@ -22,5 +31,11 @@
     <!-- Hardware -->
     <project path="hardware/xiaomi" name="hardware_xiaomi" remote="halcyon" revision="17.0" />
     <project path="hardware/mediatek" name="hardware_mediatek" remote="halcyon" revision="17.0" />
+	
 
+    <!-- Miscellaneous -->
+    <project path="device/millennium/common-kernel" name="android_device_millennium_common-kernel" remote="millennium" revision="seventeen" />
+
+    <!-- Hi please keep this repo away from yo dawg -->
+    <project path="vendor/private/keys" name="signing-keys" remote="cinna-private" revision="anyrom" />
 </manifest>
